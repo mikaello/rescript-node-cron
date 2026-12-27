@@ -27,7 +27,7 @@
     "rescript-jest-date-mock": "2.0.2"
   },
   "dependencies": {
-    "cron": "4.4.2"
+    "cron": "5.0.1"
   },
   "jest": {
     "setupFiles": [
